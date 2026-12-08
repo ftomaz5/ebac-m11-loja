@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#1e3799"/>
+  <rect x="80" y="110" width="240" height="170" rx="12" fill="#fff"/><rect x="80" y="80" width="240" height="50" rx="10" fill="#44bd32"/><rect x="175" y="190" width="50" height="90" fill="#1e3799"/><rect x="105" y="160" width="50" height="45" fill="#c8d6e5"/><rect x="245" y="160" width="50" height="45" fill="#c8d6e5"/>
+  <text x="200" y="360" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" fill="#fff" text-anchor="middle">EBAC Sports</text>
+</svg>
