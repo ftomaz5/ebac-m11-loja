@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#dff9fb"/>
+  <circle cx="200" cy="180" r="120" fill="#ffffff" stroke="#222" stroke-width="8"/><polygon points="200,130 240,160 225,205 175,205 160,160" fill="#222"/><path d="M200 130 L200 60 M240 160 L305 140 M225 205 L265 265 M175 205 L135 265 M160 160 L95 140" stroke="#222" stroke-width="6" fill="none"/>
+  <text x="200" y="360" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" fill="#1e3799" text-anchor="middle">Futebol</text>
+</svg>
